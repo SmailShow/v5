@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="0cfbbd038bc74993be7fd3572acaa90f" Name="Diagram1">
+        <EntityTypeShape EntityType="v5Model.categories" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="v5Model.deliveries" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="v5Model.manufacturers" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="v5Model.orderDetails" Width="1.5" PointX="5.25" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="v5Model.orders" Width="1.5" PointX="3" PointY="15" IsExpanded="true" />
+        <EntityTypeShape EntityType="v5Model.pickUpPoints" Width="1.5" PointX="0.75" PointY="13.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="v5Model.products" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="v5Model.roles" Width="1.5" PointX="1.5" PointY="21.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="v5Model.statuses" Width="1.5" PointX="0.75" PointY="15.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="v5Model.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="v5Model.units" Width="1.5" PointX="0.75" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="v5Model.users" Width="1.5" PointX="0.75" PointY="17.75" IsExpanded="true" />
+        <AssociationConnector Association="v5Model.FK_products_categories" ManuallyRouted="false" />
+        <AssociationConnector Association="v5Model.FK_products_deliveries" ManuallyRouted="false" />
+        <AssociationConnector Association="v5Model.FK_products_manufacturers" ManuallyRouted="false" />
+        <AssociationConnector Association="v5Model.FK_orderDetails_orders" ManuallyRouted="false" />
+        <AssociationConnector Association="v5Model.FK_orderDetails_products" ManuallyRouted="false" />
+        <AssociationConnector Association="v5Model.FK_orders_pickUpPoints" ManuallyRouted="false" />
+        <AssociationConnector Association="v5Model.FK_orders_statuses" ManuallyRouted="false" />
+        <AssociationConnector Association="v5Model.FK_orders_users" ManuallyRouted="false" />
+        <AssociationConnector Association="v5Model.FK_products_units" ManuallyRouted="false" />
+        <AssociationConnector Association="v5Model.FK_users_roles" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
